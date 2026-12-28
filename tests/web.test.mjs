@@ -35,3 +35,11 @@ test('las variables de marca que usa la web existen en la copia', () => {
 test('la portada no carga nada de otros sitios', () => {
   for (const f of paginas) assert.doesNotMatch(leer(f), /<script|<iframe|src="https?:|rel="stylesheet" href="https?:/, f);
 });
+
+test('el mapa del sitio lista la dirección canónica de cada página que Google puede indexar', () => {
+  const indexables = paginas.filter((f) => !/name="robots" content="noindex"/.test(leer(f)));
+  const canonicas = indexables.map((f) => leer(f).match(/rel="canonical" href="([^"]+)"/)[1]);
+  const mapa = [...leer('site/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  assert.deepEqual(mapa.sort(), canonicas.sort());
+  assert.match(leer('site/robots.txt'), /^Sitemap: https:\/\/www\.techecs\.eu\/sitemap\.xml$/m);
+});
