@@ -99,6 +99,13 @@ footer h2 + p { margin-top: 0.75rem; font-size: 1.1875rem; }
 .firma img { width: 14rem; }
 
 
+.correo { margin-top: 1rem; font-size: clamp(1.25rem, 3.4vw, 2.5rem); overflow-wrap: anywhere; }
+.correo a { color: var(--te-lila); }
+.cabecera { background: var(--te-verde); color: var(--te-esmalte); }
+.legal h1 { font-size: clamp(2rem, 4.4vw, 3.5rem); }
+.legal h2 { margin-top: 2.5rem; font-size: 1.5rem; }
+.legal p { margin-top: 0.75rem; max-width: 65ch; }
+
 @media (max-width: 62rem) {
   .servicios { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .contar { grid-column: 1 / -1; min-height: 14rem; }

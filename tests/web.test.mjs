@@ -4,15 +4,19 @@ import { join } from 'node:path';
 import test from 'node:test';
 
 const leer = (r) => readFileSync(r, 'utf8');
-const paginas = ['site/index.html', 'site/404.html'];
+const paginas = ['site/index.html', 'site/404.html', 'site/aviso-legal.html'];
 
 test('los archivos enlazados existen y las anclas también', () => {
   for (const f of paginas) {
     const html = leer(f);
     for (const [, ruta] of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
-      if (/^https:\/\//.test(ruta) || ruta === '/') continue;
+      if (/^(https:\/\/|mailto:)/.test(ruta) || ruta === '/') continue;
       if (ruta.startsWith('#')) assert.ok(html.includes(`id="${ruta.slice(1)}"`), `${f}: ${ruta}`);
-      else assert.ok(existsSync(join('site', ruta)), `${f}: ${ruta}`);
+      else {
+        const [archivo, ancla] = ruta.split('#');
+        assert.ok(existsSync(join('site', archivo)), `${f}: ${ruta}`);
+        if (ancla) assert.ok(leer(join('site', archivo)).includes(`id="${ancla}"`), `${f}: ${ruta}`);
+      }
     }
   }
 });
