@@ -21,6 +21,10 @@ El repositorio de marca tiene que ser público para que la web pueda leerlo sin 
 
 La web no escribe colores ni letras propios: si hace falta uno, se añade primero a la marca. Las pruebas lo comprueban.
 
+## Publicación
+
+Cloudflare está conectado a este repositorio (Workers Builds): cada cambio en `main` se publica en [www.techecs.eu](https://www.techecs.eu), y techecs.eu redirige allí. La configuración está en `wrangler.jsonc`. No hay orden de compilación, y la de despliegue es `npx wrangler deploy`.
+
 ## En local
 
 ```sh
