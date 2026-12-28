@@ -23,7 +23,10 @@ La web no escribe colores ni letras propios: si hace falta uno, se añade primer
 
 ## Publicación
 
-Cloudflare está conectado a este repositorio (Workers Builds): cada cambio en `main` se publica en [www.techecs.eu](https://www.techecs.eu), y techecs.eu redirige allí. La configuración está en `wrangler.jsonc`. No hay orden de compilación, y la de despliegue es `npx wrangler deploy`.
+La web está en GitHub Pages. El workflow «Publicar» pasa las pruebas y sube la carpeta `site/` con cada cambio en `main` y cuando llega una versión nueva de la marca.
+
+- **Ajustes:** Settings → Pages → Source: «GitHub Actions», y Custom domain: `www.techecs.eu`.
+- **DNS, en Cloudflare:** `www` es un CNAME a `techecs.github.io`, y `techecs.eu` tiene los registros A de GitHub Pages. GitHub redirige techecs.eu a www.
 
 ## En local
 
