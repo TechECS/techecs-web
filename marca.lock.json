@@ -1,0 +1,16 @@
+{
+  "version": "v1.0.0",
+  "huellas": {
+    "site/marca/tokens.css": "d75ae0b1ba8b94f310ae054ae63b487625ed838d405797188f1f59e838069f77",
+    "site/marca/componentes.css": "bbf8094a55d2ece6742cfb667f9f3b6f412f38eb080a48bb9b8012f6388d6bde",
+    "site/marca/fonts/archivo.woff2": "39e5ac09cbca157a9ae3551dcb5423fdc78967238dd0caff002ea7a32f32ad82",
+    "site/marca/fonts/OFL-Archivo.txt": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b",
+    "site/marca/logo/techecs-sobre-verde.svg": "9786659a8bf7cd430c015c92b8eda76a7f583d9e81eba829e00b3268dfc7d3e6",
+    "site/marca/logo/techecs-sobre-manganeso.svg": "9786659a8bf7cd430c015c92b8eda76a7f583d9e81eba829e00b3268dfc7d3e6",
+    "site/marca/logo/simbolo-pruebas-color.svg": "c682a2062d97b0ab6c1fec1ca0c6ea105fc3139aebfc2933573099e2ff839ef3",
+    "site/marca/logo/favicon.svg": "092e2540442e6fa300f3791a719e81508b35d26bcfbaea6809ea65ca4405e918",
+    "site/favicon.ico": "a0856f7e028e4baa385448b4134df3ec04fb2236e8c5f1d21c21540427c718e7",
+    "site/marca/logo/favicon-180.png": "9af2d43bb83d45c151a1040f0f94462e2b19afd36afaf8dde7c4cc87e4974f53",
+    "site/marca/compartir.png": "e5d36b4309405032f112cfc68b3831f02a655a236c9543f1a0dab15c5df89437"
+  }
+}

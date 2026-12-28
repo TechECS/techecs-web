@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import test from 'node:test';
+
+const leer = (r) => readFileSync(r, 'utf8');
+const paginas = ['site/index.html', 'site/404.html'];
+
+test('los archivos enlazados existen y las anclas también', () => {
+  for (const f of paginas) {
+    const html = leer(f);
+    for (const [, ruta] of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
+      if (/^https:\/\//.test(ruta) || ruta === '/') continue;
+      if (ruta.startsWith('#')) assert.ok(html.includes(`id="${ruta.slice(1)}"`), `${f}: ${ruta}`);
+      else assert.ok(existsSync(join('site', ruta)), `${f}: ${ruta}`);
+    }
+  }
+});
+
+test('la web no escribe colores ni letras propios: usa los de la marca', () => {
+  const css = leer('site/css/web.css');
+  assert.doesNotMatch(css, /#[0-9a-f]{3,8}\b(?=[;\s,)])|rgba?\(|hsla?\(/i);
+  assert.doesNotMatch(css, /font-family/);
+});
+
+test('las variables de marca que usa la web existen en la copia', () => {
+  const definidas = new Set(leer('site/marca/tokens.css').match(/--te-[\w-]+(?=:)/g));
+  for (const [v] of leer('site/css/web.css').matchAll(/(?<=var\()--te-[\w-]+/g)) assert.ok(definidas.has(v), v);
+});
+
+test('la portada no carga nada de otros sitios', () => {
+  for (const f of paginas) assert.doesNotMatch(leer(f), /<script|<iframe|src="https?:|rel="stylesheet" href="https?:/, f);
+});

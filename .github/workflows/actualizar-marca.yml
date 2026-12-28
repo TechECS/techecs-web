@@ -1,0 +1,78 @@
+name: Actualizar marca
+
+# Descarga la última versión publicada de TechECS/techecs-marca y la guarda en la web.
+#   - Sola, cada 6 horas. Si no hay versión nueva, no hace nada.
+#   - A mano, con «Run workflow»: sin versión, coge la última; con una versión, deja esa fijada.
+# Si las pruebas de la web fallan con la marca nueva, no se sube nada.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versión que se fija, por ejemplo v1.0.0 (vacío: la última)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: marca
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Ver si hay versión nueva
+        id: marca
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PEDIDA: ${{ inputs.version }}
+          EVENTO: ${{ github.event_name }}
+        run: |
+          repo=$(jq -r .repositorio marca.json); actual=$(jq -r .version marca.json); fijada=$(jq -r .fijada marca.json)
+          if [ "$EVENTO" = schedule ] && [ "$fijada" = true ]; then
+            echo "::notice::La marca está fijada en $actual. Ejecuta este workflow a mano, sin versión, para volver a la última."; exit 0
+          fi
+          if [ -n "$PEDIDA" ]; then
+            version=$PEDIDA; opcion=--fijar
+          elif ! version=$(gh api "repos/$repo/releases/latest" --jq .tag_name); then
+            aviso="No se puede leer la última versión de $repo. ¿Es público y tiene una versión publicada?"
+            if [ "$EVENTO" = schedule ]; then echo "::warning::$aviso"; exit 0; fi
+            echo "::error::$aviso"; exit 1
+          fi
+          echo "$version" | grep -qxE 'v[0-9]+\.[0-9]+\.[0-9]+' || { echo "::error::Versión no válida"; exit 1; }
+          if [ "$version" = "$actual" ] && [ "$fijada" = "$([ -n "$PEDIDA" ] && echo true || echo false)" ]; then
+            echo "La web ya usa $actual."; exit 0
+          fi
+          { echo "repo=$repo"; echo "version=$version"; echo "opcion=$opcion"; } >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.marca.outputs.version != ''
+        with:
+          repository: ${{ steps.marca.outputs.repo }}
+          ref: refs/tags/${{ steps.marca.outputs.version }}
+          path: .marca
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: steps.marca.outputs.version != ''
+        with:
+          node-version: 22
+      - name: Copiar, probar y subir
+        if: steps.marca.outputs.version != ''
+        env:
+          VERSION: ${{ steps.marca.outputs.version }}
+          OPCION: ${{ steps.marca.outputs.opcion }}
+        run: |
+          node scripts/marca.mjs .marca "$VERSION" $OPCION
+          rm -rf .marca
+          node --test tests/*.test.mjs
+          git add -A site/marca site/favicon.ico marca.json marca.lock.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "chore(marca): usa techecs-marca $VERSION"
+          git push -q origin HEAD:main

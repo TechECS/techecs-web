@@ -1,0 +1,18 @@
+{
+  "repositorio": "TechECS/techecs-marca",
+  "version": "v1.0.0",
+  "fijada": false,
+  "archivos": {
+    "brand/tokens.css": "site/marca/tokens.css",
+    "brand/componentes.css": "site/marca/componentes.css",
+    "brand/fonts/archivo.woff2": "site/marca/fonts/archivo.woff2",
+    "brand/fonts/OFL-Archivo.txt": "site/marca/fonts/OFL-Archivo.txt",
+    "brand/logo/techecs-sobre-verde.svg": "site/marca/logo/techecs-sobre-verde.svg",
+    "brand/logo/techecs-sobre-manganeso.svg": "site/marca/logo/techecs-sobre-manganeso.svg",
+    "brand/logo/simbolo-pruebas-color.svg": "site/marca/logo/simbolo-pruebas-color.svg",
+    "brand/logo/favicon.svg": "site/marca/logo/favicon.svg",
+    "brand/logo/favicon.ico": "site/favicon.ico",
+    "brand/logo/favicon-180.png": "site/marca/logo/favicon-180.png",
+    "brand/redes/compartir.png": "site/marca/compartir.png"
+  }
+}

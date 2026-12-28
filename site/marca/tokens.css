@@ -1,0 +1,30 @@
+/* Tokens de marca de TechECS_EU: colores, letra y medidas de la guía como variables CSS.
+   Se editan solo en TechECS/techecs-marca. En los demás repositorios este archivo es una copia sincronizada. */
+@font-face {
+  font-family: "Archivo";
+  src: url("fonts/archivo.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+:root {
+  /* Paleta principal */
+  --te-verde: #0B6B4F;
+  --te-manganeso: #1D1422;
+  --te-lila: #C9B6FF;
+  --te-esmalte: #F6F7F2;
+
+  /* Apoyo */
+  --te-gris: #5E5766;
+  --te-linea: #D9D6DC;
+
+  /* Letra */
+  --te-letra: "Archivo", "Arial", sans-serif;
+  --te-titulo-peso: 750;
+  --te-titulo-ancho: 118%;
+
+  /* La base: el trazo del guion bajo */
+  --te-base-alto: 0.5rem;
+  --te-base-trazo: 1.5rem;
+  --te-base-hueco: 0.75rem;
+}

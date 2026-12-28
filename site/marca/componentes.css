@@ -1,0 +1,20 @@
+/* Piezas de la marca listas para usar. Necesita tokens.css.
+   .te-base         línea continua: el proyecto está en marcha
+   .te-base.pruebas línea a trazos: el proyecto está en pruebas */
+.te-titulo {
+  font-family: var(--te-letra);
+  font-weight: var(--te-titulo-peso);
+  font-stretch: var(--te-titulo-ancho);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+}
+.te-base {
+  display: block;
+  height: var(--te-base-alto);
+  background: currentColor;
+  border: 0;
+  margin: 0;
+}
+.te-base.pruebas {
+  background: repeating-linear-gradient(90deg, currentColor 0 var(--te-base-trazo), transparent 0 calc(var(--te-base-trazo) + var(--te-base-hueco)));
+}
