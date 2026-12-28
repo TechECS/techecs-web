@@ -5,15 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TechECS_EU</title>
 <meta name="description" content="Desarrollo de software, SaaS, hosting y dominios, entornos corporativos, IoT y seguridad para empresas, desde Zaragoza.">
-<meta name="claude:search" content="Web de TechECS_EU, de Zaragoza. Presenta los servicios para empresas (software, SaaS, hosting y dominios, entornos corporativos, IoT y seguridad), los proyectos propios en marcha y los prototipos. Fondo verde, lila y claro, con los proyectos apoyados en una línea. También: web corporativa, página de servicios.">
+<meta name="claude:search" content="Web de TechECS_EU, de Zaragoza. Presenta los servicios para empresas (software, SaaS, hosting y dominios, entornos corporativos, IoT y seguridad), los proyectos propios en marcha y los prototipos. Portada verde con una pequeña ciudad isométrica y una torre mudéjar. También: web corporativa, página de servicios.">
 <meta name="theme-color" content="#0B6B4F">
 <meta property="og:title" content="TechECS_EU">
 <meta property="og:description" content="Software, infraestructura y seguridad para empresas, desde Zaragoza.">
+<meta property="og:image" content="https://techecs.eu/marca/compartir.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <link rel="icon" href="marca/logo/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="marca/logo/favicon-180.png">
 <link rel="stylesheet" href="marca/tokens.css">
+<link rel="stylesheet" href="marca/temas.css">
 <link rel="stylesheet" href="marca/componentes.css">
 <link rel="stylesheet" href="css/web.css">
 </head>
@@ -22,73 +24,69 @@
 
 <header class="portada">
   <nav aria-label="Secciones">
+    <a class="logo" href="#contenido"><img src="marca/logo/techecs-sobre-verde.svg" alt="TechECS_EU" width="1502" height="151"></a>
     <a href="#servicios">Servicios</a>
     <a href="#en-marcha">Proyectos</a>
-    <a href="#en-pruebas">En pruebas</a>
     <a href="#contacto">Contacto</a>
   </nav>
-  <h1><img src="marca/logo/techecs-sobre-verde.svg" alt="TechECS_EU" width="1502" height="151"></h1>
-  <p class="lema">Software, infraestructura y seguridad para empresas, desde Zaragoza.</p>
-  <div class="estante">
-    <div class="tramo">
-      <ul aria-label="Proyectos en marcha">
-        <li><a href="#zaramapa"><img src="img/zaramapa.svg" alt="ZaraMapa" width="256" height="256"></a></li>
-        <li><a href="#obras"><img src="img/obras.png" alt="Obras e Incidencias Zaragoza" width="256" height="256"></a></li>
-        <li><a href="#arqueologia"><img src="img/arqueologia.png" alt="Arqueología Sonora" width="256" height="256"></a></li>
-      </ul>
-      <span class="te-base"></span>
-      <p>En marcha</p>
-    </div>
-    <div class="tramo">
-      <ul aria-label="Prototipos en pruebas">
-        <li><a class="hueco" href="#techcra">CRA</a></li>
-        <li><a class="hueco" href="#tech-psim">PSIM</a></li>
-        <li><a class="hueco" href="#techcrm">CRM</a></li>
-        <li><a class="hueco" href="#techpro">PRO</a></li>
-      </ul>
-      <span class="te-base pruebas"></span>
-      <p>En pruebas</p>
-    </div>
+  <div class="frase">
+    <h1 class="te-titulo">Software para tu empresa y todo lo que lo sostiene</h1>
+    <p>Desarrollo, hosting, entornos corporativos, IoT y seguridad, desde Zaragoza.</p>
+    <p class="enlaces" data-tema="oscuro"><a class="te-boton" href="#contacto">Contar qué necesitas</a> <a class="te-boton secundario" href="#servicios">Ver los servicios</a></p>
   </div>
+  <img class="ciudad" src="marca/ilustraciones/ciudad-animada.svg" alt="" width="1600" height="1353">
 </header>
+<div class="trama ladrillo" aria-hidden="true"></div>
 
 <main id="contenido">
 <section id="servicios" aria-labelledby="t-servicios">
   <h2 class="te-titulo" id="t-servicios">Servicios para empresas</h2>
   <p class="nota">Desde el programa que usa tu equipo hasta el servidor, la red y los dispositivos que lo sostienen.</p>
-  <div class="rejilla tres">
-    <article>
-      <h3 class="te-titulo">Software para empresas</h3>
-      <p>Aplicaciones hechas a la medida de cómo trabaja tu empresa: gestión interna, paneles de datos e integraciones.</p>
-      <span class="te-base"></span>
+  <div class="servicios">
+    <article class="verde doble">
+      <div>
+        <h3 class="te-titulo">Software para empresas</h3>
+        <p>Aplicaciones hechas a la medida de cómo trabaja tu empresa: gestión interna, paneles de datos e integraciones.</p>
+      </div>
+      <img src="marca/ilustraciones/software.svg" alt="" loading="lazy">
     </article>
-    <article>
-      <h3 class="te-titulo">SaaS</h3>
-      <p>Productos propios que se usan desde el navegador y se contratan como servicio, sin instalar nada.</p>
-      <span class="te-base"></span>
+    <article class="lila">
+      <div>
+        <h3 class="te-titulo">SaaS</h3>
+        <p>Productos propios que se usan desde el navegador y se contratan como servicio, sin instalar nada.</p>
+      </div>
+      <img src="marca/ilustraciones/saas.svg" alt="" loading="lazy">
     </article>
-    <article>
-      <h3 class="te-titulo">Hosting y dominios</h3>
-      <p>Registro del dominio y alojamiento de webs y aplicaciones.</p>
-      <span class="te-base"></span>
+    <article class="menta">
+      <div>
+        <h3 class="te-titulo">Hosting y dominios</h3>
+        <p>Registro del dominio y alojamiento de webs y aplicaciones.</p>
+      </div>
+      <img src="marca/ilustraciones/hosting.svg" alt="" loading="lazy">
     </article>
-    <article>
-      <h3 class="te-titulo">Entornos corporativos</h3>
-      <p>Cuentas, equipos, redes y servidores de la empresa, en la nube o en la oficina.</p>
-      <span class="te-base"></span>
+    <article class="manganeso">
+      <div>
+        <h3 class="te-titulo">Entornos corporativos</h3>
+        <p>Cuentas, equipos, redes y servidores de la empresa, en la nube o en la oficina.</p>
+      </div>
+      <img src="marca/ilustraciones/entornos.svg" alt="" loading="lazy">
     </article>
-    <article>
-      <h3 class="te-titulo">IoT</h3>
-      <p>Sensores y dispositivos conectados que envían sus datos a donde hacen falta.</p>
-      <span class="te-base"></span>
+    <article class="blanco">
+      <div>
+        <h3 class="te-titulo">IoT</h3>
+        <p>Sensores y dispositivos conectados que envían sus datos a donde hacen falta.</p>
+      </div>
+      <img src="marca/ilustraciones/iot.svg" alt="" loading="lazy">
     </article>
-    <article>
-      <h3 class="te-titulo">Seguridad</h3>
-      <p>Protección de los sistemas, los accesos y los datos de la empresa.</p>
-      <span class="te-base"></span>
+    <article class="noche doble">
+      <div>
+        <h3 class="te-titulo">Seguridad</h3>
+        <p>Protección de los sistemas, los accesos y los datos de la empresa.</p>
+      </div>
+      <img src="marca/ilustraciones/seguridad.svg" alt="" loading="lazy">
     </article>
+    <a class="contar" href="#contacto"><span class="te-titulo">¿Qué necesita tu empresa?</span></a>
   </div>
-  <p class="enlaces"><a class="boton" href="#contacto">Contar qué necesita tu empresa</a></p>
 </section>
 
 <section id="en-marcha" aria-labelledby="t-marcha">
@@ -99,7 +97,7 @@
     <div>
       <h3 class="te-titulo">ZaraMapa</h3>
       <p>Un mapa que junta los datos públicos de Zaragoza que están repartidos por muchas webs: gasolineras, Bizi, bus y tranvía, farmacias de guardia, obras y cortes.</p>
-      <p class="enlaces"><a class="boton" href="https://www.zaramapa.es">Abrir ZaraMapa</a> <a href="https://techecs.github.io/zaramapa-estado/">Ver si funciona ahora</a> <a href="https://github.com/TechECS/zaramapa-app">App para Android, en prototipo</a></p>
+      <p class="enlaces"><a class="te-boton" href="https://www.zaramapa.es">Abrir ZaraMapa</a> <a href="https://techecs.github.io/zaramapa-estado/">Ver si funciona ahora</a> <a href="https://github.com/TechECS/zaramapa-app">App para Android, en prototipo</a></p>
     </div>
     <span class="te-base"></span>
   </article>
@@ -108,7 +106,7 @@
     <div>
       <h3 class="te-titulo">Obras e Incidencias Zaragoza</h3>
       <p>Obras, cortes y retenciones del Ayuntamiento y de la DGT en un solo mapa, actualizado cada hora. Es un servicio independiente y gratuito, no una fuente oficial.</p>
-      <p class="enlaces"><a class="boton" href="https://obraseincidenciaszaragoza.es/">Abrir el mapa</a> <a href="https://github.com/aabadmo4/oi_zgz">Ver el código</a></p>
+      <p class="enlaces"><a class="te-boton" href="https://obraseincidenciaszaragoza.es/">Abrir el mapa</a> <a href="https://github.com/aabadmo4/oi_zgz">Ver el código</a></p>
     </div>
     <span class="te-base"></span>
   </article>
@@ -117,7 +115,7 @@
     <div>
       <h3 class="te-titulo">Arqueología Sonora</h3>
       <p>Microdocumentales de música de un minuto, con sus fuentes.</p>
-      <p class="enlaces"><a class="boton" href="https://arqueologiasonora.techecs.eu/">Abrir Arqueología Sonora</a> <a href="https://github.com/aabadmo4/arqueologia-sonora-web">Ver el código de la web</a></p>
+      <p class="enlaces"><a class="te-boton" href="https://arqueologiasonora.techecs.eu/">Abrir Arqueología Sonora</a> <a href="https://github.com/aabadmo4/arqueologia-sonora-web">Ver el código de la web</a></p>
     </div>
     <span class="te-base"></span>
   </article>
@@ -171,8 +169,17 @@
     </article>
   </div>
 </section>
+
+<section id="origen" aria-labelledby="t-origen">
+  <img src="marca/ilustraciones/aragon.svg" alt="Torre mudéjar rodeada de edificios de oficinas" width="1600" height="1811" loading="lazy">
+  <div>
+    <h2 class="te-titulo" id="t-origen">De Zaragoza, y se nota</h2>
+    <p>El verde y el manganeso de esta web son los colores de la cerámica mudéjar aragonesa. De las torres y los azulejos salen también las estrellas y los ladrillos que la acompañan.</p>
+  </div>
+</section>
 </main>
 
+<div class="trama azulejo" aria-hidden="true"></div>
 <footer id="contacto">
   <div>
     <h2 class="te-titulo">Contacto</h2>

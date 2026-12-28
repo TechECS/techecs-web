@@ -15,7 +15,7 @@ La identidad vive en [TechECS/techecs-marca](https://github.com/TechECS/techecs-
 
 - **Sola, cada 6 horas.** El workflow «Actualizar marca» mira si hay versión nueva, la copia, pasa las pruebas y la sube a `main`. Si las pruebas fallan, no sube nada.
 - **Al momento.** Actions → Actualizar marca → Run workflow, con la versión vacía.
-- **Volver a una versión anterior.** Lo mismo, escribiendo la versión (`v1.0.0`). Queda fijada hasta que lo ejecutes otra vez con la versión vacía.
+- **Volver a una versión anterior.** Lo mismo, escribiendo la versión (`v2.0.0`). Queda fijada hasta que lo ejecutes otra vez con la versión vacía.
 
 El repositorio de marca tiene que ser público para que la web pueda leerlo sin token.
 
@@ -26,5 +26,5 @@ La web no escribe colores ni letras propios: si hace falta uno, se añade primer
 ```sh
 npx http-server site                              # ver la web
 node --test tests/*.test.mjs                      # pruebas
-node scripts/marca.mjs ../techecs-marca v1.0.0    # copiar una versión de la marca a mano
+node scripts/marca.mjs ../techecs-marca v2.0.0    # copiar una versión de la marca a mano
 ```

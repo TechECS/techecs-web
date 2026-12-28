@@ -1,10 +1,15 @@
 /* Tokens de marca de TechECS_EU: colores, letra y medidas de la guía como variables CSS.
    Se editan solo en TechECS/techecs-marca. En los demás repositorios este archivo es una copia sincronizada. */
 @font-face {
-  font-family: "Archivo";
-  src: url("fonts/archivo.woff2") format("woff2");
-  font-weight: 100 900;
-  font-stretch: 62% 125%;
+  font-family: "Stack Sans Notch";
+  src: url("fonts/stack-notch.woff2") format("woff2");
+  font-weight: 200 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Stack Sans Text";
+  src: url("fonts/stack-text.woff2") format("woff2");
+  font-weight: 200 700;
   font-display: swap;
 }
 :root {
@@ -14,14 +19,30 @@
   --te-lila: #C9B6FF;
   --te-esmalte: #F6F7F2;
 
+  /* Tonos: dan volumen a las ilustraciones y estados a los programas */
+  --te-verde-noche: #06382B;
+  --te-verde-vivo: #1F9A73;
+  --te-menta: #A8E0C8;
+  --te-violeta: #8468E0;
+  --te-violeta-noche: #4B3399;
+  --te-lila-claro: #E9E1FF;
+
   /* Apoyo */
+  --te-blanco: #FFFFFF;
   --te-gris: #5E5766;
   --te-linea: #D9D6DC;
+  --te-manganeso-claro: #30253A;
+
+  /* Avisos: solo dentro de los programas, siempre con icono y palabra */
+  --te-aviso: #8F5300;
+  --te-aviso-claro: #FBEBC8;
+  --te-error: #B3261E;
+  --te-error-claro: #FBE3DF;
 
   /* Letra */
-  --te-letra: "Archivo", "Arial", sans-serif;
-  --te-titulo-peso: 750;
-  --te-titulo-ancho: 118%;
+  --te-letra-titulos: "Stack Sans Notch", "Arial", sans-serif;
+  --te-letra: "Stack Sans Text", "Arial", sans-serif;
+  --te-titulo-peso: 700;
 
   /* La base: el trazo del guion bajo */
   --te-base-alto: 0.5rem;

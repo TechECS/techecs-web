@@ -1,0 +1,28 @@
+/* Temas para programas y paneles. Necesita tokens.css.
+   data-tema:    claro (por defecto) u oscuro, en <html> o en cualquier bloque.
+   data-entorno: produccion, pruebas o interno. Cambia la franja .te-entorno y dice dónde se está trabajando. */
+:root, [data-tema="claro"] {
+  --te-fondo: var(--te-esmalte);
+  --te-superficie: var(--te-blanco);
+  --te-tinta: var(--te-manganeso);
+  --te-tinta-suave: var(--te-gris);
+  --te-borde: var(--te-linea);
+  --te-accion: var(--te-verde);
+  --te-accion-encima: var(--te-verde-noche);
+  --te-accion-tinta: var(--te-esmalte);
+  --te-dato-1: var(--te-verde-vivo);
+  --te-dato-2: var(--te-violeta);
+}
+[data-tema="oscuro"] {
+  --te-fondo: var(--te-manganeso);
+  --te-superficie: var(--te-manganeso-claro);
+  --te-tinta: var(--te-esmalte);
+  --te-tinta-suave: var(--te-linea);
+  --te-borde: var(--te-gris);
+  --te-accion: var(--te-lila);
+  --te-accion-encima: var(--te-lila-claro);
+  --te-accion-tinta: var(--te-manganeso);
+}
+[data-entorno] { --te-entorno-fondo: var(--te-verde); --te-entorno-tinta: var(--te-esmalte); }
+[data-entorno="pruebas"] { --te-entorno-fondo: var(--te-lila); --te-entorno-tinta: var(--te-manganeso); }
+[data-entorno="interno"] { --te-entorno-fondo: var(--te-manganeso); --te-entorno-tinta: var(--te-lila); }

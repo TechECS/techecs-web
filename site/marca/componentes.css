@@ -2,11 +2,10 @@
    .te-base         línea continua: el proyecto está en marcha
    .te-base.pruebas línea a trazos: el proyecto está en pruebas */
 .te-titulo {
-  font-family: var(--te-letra);
+  font-family: var(--te-letra-titulos);
   font-weight: var(--te-titulo-peso);
-  font-stretch: var(--te-titulo-ancho);
   line-height: 1.05;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
 }
 .te-base {
   display: block;
@@ -18,3 +17,67 @@
 .te-base.pruebas {
   background: repeating-linear-gradient(90deg, currentColor 0 var(--te-base-trazo), transparent 0 calc(var(--te-base-trazo) + var(--te-base-hueco)));
 }
+
+/* Botones. Necesitan temas.css, igual que todo lo que sigue. */
+.te-boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.125rem;
+  border: 2px solid var(--te-accion);
+  background: var(--te-accion);
+  color: var(--te-accion-tinta);
+  font: 600 1rem/1.25 var(--te-letra);
+  text-decoration: none;
+  cursor: pointer;
+}
+.te-boton:hover { background: var(--te-accion-encima); border-color: var(--te-accion-encima); }
+.te-boton:focus-visible { outline: 3px solid var(--te-violeta); outline-offset: 3px; }
+.te-boton:disabled { background: var(--te-borde); border-color: var(--te-borde); color: var(--te-tinta-suave); cursor: not-allowed; }
+.te-boton.secundario { background: transparent; color: var(--te-accion); }
+.te-boton.secundario:hover { background: var(--te-accion); color: var(--te-accion-tinta); }
+.te-boton.peligro { background: var(--te-error); border-color: var(--te-error); color: var(--te-blanco); }
+
+/* Estados: siempre con palabra, el color solo no basta */
+.te-estado {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.1875rem 0.5rem;
+  font: 600 0.8125rem/1.3 var(--te-letra);
+  white-space: nowrap;
+  background: var(--te-linea);
+  color: var(--te-manganeso);
+}
+.te-estado.correcto { background: var(--te-menta); color: var(--te-verde-noche); }
+.te-estado.informacion { background: var(--te-lila-claro); color: var(--te-violeta-noche); }
+.te-estado.aviso { background: var(--te-aviso-claro); color: var(--te-aviso); }
+.te-estado.error { background: var(--te-error-claro); color: var(--te-error); }
+.te-estado.pruebas { background: transparent; color: inherit; outline: 1.5px dashed currentColor; outline-offset: -1.5px; }
+
+/* Campos */
+.te-campo { display: grid; gap: 0.375rem; font: 600 0.9375rem/1.3 var(--te-letra); color: var(--te-tinta); }
+.te-campo input, .te-campo select, .te-campo textarea {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--te-tinta-suave);
+  border-radius: 0;
+  background: var(--te-superficie);
+  color: var(--te-tinta);
+  font: 400 1rem/1.4 var(--te-letra);
+}
+.te-campo :is(input, select, textarea):focus { outline: 3px solid var(--te-violeta); outline-offset: 0; }
+.te-campo [aria-invalid="true"] { border: 2px solid var(--te-error); }
+.te-campo small { font-weight: 400; font-size: 0.875rem; color: var(--te-tinta-suave); }
+.te-campo [aria-invalid="true"] ~ small { color: var(--te-error); font-weight: 600; }
+
+/* Tarjeta apoyada en su base, tabla y franja de entorno */
+.te-tarjeta { background: var(--te-superficie); color: var(--te-tinta); padding: 1.25rem; border-bottom: var(--te-base-alto) solid var(--te-accion); }
+.te-tabla { width: 100%; border-collapse: collapse; font: 400 0.9375rem/1.4 var(--te-letra); color: var(--te-tinta); }
+.te-tabla :is(th, td) { padding: 0.5rem 0.75rem 0.5rem 0; text-align: left; border-bottom: 1px solid var(--te-borde); }
+.te-tabla th { font-weight: 600; color: var(--te-tinta-suave); }
+.te-tabla .num { text-align: right; font-variant-numeric: tabular-nums; }
+.te-entorno { padding: 0.375rem 1rem; background: var(--te-entorno-fondo); color: var(--te-entorno-tinta); font: 600 0.875rem/1.4 var(--te-letra); }

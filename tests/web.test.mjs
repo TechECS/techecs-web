@@ -24,7 +24,7 @@ test('la web no escribe colores ni letras propios: usa los de la marca', () => {
 });
 
 test('las variables de marca que usa la web existen en la copia', () => {
-  const definidas = new Set(leer('site/marca/tokens.css').match(/--te-[\w-]+(?=:)/g));
+  const definidas = new Set((leer('site/marca/tokens.css') + leer('site/marca/temas.css')).match(/--te-[\w-]+(?=:)/g));
   for (const [v] of leer('site/css/web.css').matchAll(/(?<=var\()--te-[\w-]+/g)) assert.ok(definidas.has(v), v);
 });
 

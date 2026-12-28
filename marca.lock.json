@@ -1,16 +1,29 @@
 {
-  "version": "v1.0.0",
+  "version": "v2.0.0",
   "huellas": {
-    "site/marca/tokens.css": "d75ae0b1ba8b94f310ae054ae63b487625ed838d405797188f1f59e838069f77",
-    "site/marca/componentes.css": "bbf8094a55d2ece6742cfb667f9f3b6f412f38eb080a48bb9b8012f6388d6bde",
-    "site/marca/fonts/archivo.woff2": "39e5ac09cbca157a9ae3551dcb5423fdc78967238dd0caff002ea7a32f32ad82",
-    "site/marca/fonts/OFL-Archivo.txt": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b",
-    "site/marca/logo/techecs-sobre-verde.svg": "9786659a8bf7cd430c015c92b8eda76a7f583d9e81eba829e00b3268dfc7d3e6",
-    "site/marca/logo/techecs-sobre-manganeso.svg": "9786659a8bf7cd430c015c92b8eda76a7f583d9e81eba829e00b3268dfc7d3e6",
+    "site/marca/tokens.css": "ff904ff6dc50a6c1e7368059142f62a41599faa6f816ceac416502a3157436a6",
+    "site/marca/temas.css": "cebef744d1f82b15866c1b599d2f2f58c6bf797ee0efdee56c23083e8e5f3c4b",
+    "site/marca/componentes.css": "806f0a5cbf547680aab2ab3b028c71591213793268816fa9e9aae7f7acb5394c",
+    "site/marca/fonts/stack-notch.woff2": "e8bf6ad43bfc5f03e979ff06d006804854bc7850228f0cbc885c6f48ff165a8e",
+    "site/marca/fonts/stack-text.woff2": "f35fb13241df59d7ee9adf6376813c0019a1a3ce64148762b7db00424c636e77",
+    "site/marca/fonts/OFL-StackSans.txt": "ebffb381c127e2c8b2b4d7e9e2aa515bb44ba2c62bf1db2f75ce5ea25e7005bb",
+    "site/marca/ilustraciones/ciudad-animada.svg": "bf34abf18b3d276f6069b30f329a4d2298b05dfd70ea23515305bd410ffba27c",
+    "site/marca/ilustraciones/software.svg": "ac3413962f11519a3880cd50d225a7eec6c0cdc62118238330d990fbf61eb303",
+    "site/marca/ilustraciones/saas.svg": "9c10a2c4c114020428554cbd20c9924e928f8816d3709c7e4e1ccae3f202132d",
+    "site/marca/ilustraciones/hosting.svg": "3fe81a8acf2216fc6e84a2ec938ad85fb8b366e1fa2890f84eded4771b0800d2",
+    "site/marca/ilustraciones/entornos.svg": "72cf3caf2608e5336a50c396913481b202c740b357b6641eedcb29f6d6412b32",
+    "site/marca/ilustraciones/iot.svg": "f177571540144aa8df8210e11e44c7c60d1a9a93ad39747fcd871d78ab0351df",
+    "site/marca/ilustraciones/seguridad.svg": "fb87a09556cb7ebf80fe0f369514a1bd80057a89919bb63041711626ff4aa398",
+    "site/marca/ilustraciones/aragon.svg": "d33ddf45171750e1a4c474d349a42a3eb70a992fbc6497326cfc5f27fc51ebde",
+    "site/marca/tramas/ladrillo-verde.svg": "6d350340ae864acdc736d74989736a0aaade184d8b609a88acf9ff6d714f9b0a",
+    "site/marca/tramas/ladrillo-lila.svg": "0d9107261d2b515672dc007038c06c1dd46bd30a937fbf8025c54826590c0659",
+    "site/marca/tramas/azulejo-manganeso.svg": "e0f787938267735bfaaf0e85722b7f7e59ebcc49d976f37498140e3b4e7624a1",
+    "site/marca/logo/techecs-sobre-verde.svg": "f94cacbdc3b29cd1f0c8b63b12f0fcc3044c2c3db1706e060bdcb5c0b5fdb3ea",
+    "site/marca/logo/techecs-sobre-manganeso.svg": "f94cacbdc3b29cd1f0c8b63b12f0fcc3044c2c3db1706e060bdcb5c0b5fdb3ea",
     "site/marca/logo/simbolo-pruebas-color.svg": "c682a2062d97b0ab6c1fec1ca0c6ea105fc3139aebfc2933573099e2ff839ef3",
     "site/marca/logo/favicon.svg": "092e2540442e6fa300f3791a719e81508b35d26bcfbaea6809ea65ca4405e918",
     "site/favicon.ico": "a0856f7e028e4baa385448b4134df3ec04fb2236e8c5f1d21c21540427c718e7",
     "site/marca/logo/favicon-180.png": "9af2d43bb83d45c151a1040f0f94462e2b19afd36afaf8dde7c4cc87e4974f53",
-    "site/marca/compartir.png": "e5d36b4309405032f112cfc68b3831f02a655a236c9543f1a0dab15c5df89437"
+    "site/marca/compartir.png": "9a0c35acadeb2369a7b67578dcefa7bbd900ed2660e623f007b158ec1080c353"
   }
 }
